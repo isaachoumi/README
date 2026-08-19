@@ -1,0 +1,13 @@
+{
+  "name": "readme-omniroute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OmniRoute AI gateway install for this project",
+  "scripts": {
+    "start": "omniroute",
+    "gateway": "omniroute"
+  },
+  "dependencies": {
+    "omniroute": "^3.8.49"
+  }
+}
